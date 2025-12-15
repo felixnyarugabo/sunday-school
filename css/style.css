@@ -1,0 +1,69 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main{
+    height: 100vh;
+    width: 100%;
+     background-image: url(/image/bible.webp);
+    background-repeat:no-repeat ;
+    background-color: orangered;
+    
+}
+.head{
+    height: 20%;
+    width: 100%;
+    background-color: rgba(240, 248, 255, 0.352);
+    display: flex;
+    justify-content: flex-end;
+}
+.nav{
+    height: 100%;
+    width: 60%;
+    background-color: aqua;
+}
+.nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+    counter-reset: 10;
+    cursor: pointer;
+
+}
+.nav li{
+    margin-left:59px;
+    font-size: xx-large;
+}
+.page2{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-right:15px;
+     background-image: url(/image/bibiliaaaa.jpg);
+}
+.kiswahili{
+    height: 100vh;
+    width: 100%;
+    background-color: antiquewhite;
+     /* background-image: url(/image/bibiliaaaa.jpg); */
+}
+.kichawa{
+    height:10%;
+    width: 100%;
+    /* background-color: aliceblue; */
+    color: orangered;
+    font-weight: 900;
+     background-image: url(/image/bibiliaaaa.jpg);
+}
+.siku{
+    height: 90%;
+    width: 100%;
+    background-image: url(/image/bibiliaaaa.jpg);
+    color: white;
+}
